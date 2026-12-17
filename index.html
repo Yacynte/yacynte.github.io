@@ -1,1521 +1,356 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- GoatCounter: cookie-free, privacy-friendly analytics -->
-  <script data-goatcounter="https://divan.goatcounter.com/count"
-          async src="https://gc.zgo.at/count.js"></script>
   <meta charset="UTF-8">
-
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Batchaya Yacynte · Robotics &amp; Computer Vision Engineer</title>
+  <meta name="description" content="Robotics and computer vision engineer. I build camera-based perception and control for drones and mobile robots and test it on real hardware. M.Eng. AI Engineering & Autonomous Systems, TH Ingolstadt.">
 
-  <title>Batchaya Yacynte - Perception &amp; Autonomy Engineer</title>
-
-  <meta
-    name="description"
-    content="Perception engineer building real-time vision systems for GPS-denied UAV navigation. M.Eng. AI Engineering &amp; Autonomous Systems, TH Ingolstadt."
-  >
-
-  <!-- Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-  <link
-    href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,500&family=JetBrains+Mono:wght@400;500&display=swap"
-    rel="stylesheet"
-  >
-
-  <!-- Link previews (LinkedIn, email, messengers) -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://yacynte.github.io/">
-  <meta property="og:title" content="Batchaya Yacynte — Perception &amp; Autonomy Engineer">
-  <meta property="og:description" content="Real-time vision systems for GPS-denied UAV navigation. M.Eng. AI Engineering &amp; Autonomous Systems, TH Ingolstadt. Available from 1 January 2027.">
-  <meta property="og:image" content="https://yacynte.github.io/Batchaya_LinkedIn_Cover1.png">
+  <meta property="og:title" content="Batchaya Yacynte · Robotics & Computer Vision Engineer">
+  <meta property="og:description" content="Camera-based perception and control for drones and mobile robots. M.Eng. TH Ingolstadt, master's thesis 1.3. Open to roles in Germany from January 2027.">
+  <meta property="og:image" content="https://yacynte.github.io/assets/img/engel/motivation_overlay_end.jpg">
   <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.ico">
 
-  <link rel="icon" type="image/x-icon" href="assets/Divan-Batchaya.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 
-  <!-- Main stylesheet -->
-  <link rel="stylesheet" href="style.css">
+  <!-- GoatCounter: cookie-free analytics -->
+  <script data-goatcounter="https://divan.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
-
 <body>
 
-  <!-- =========================================================
-       NAVIGATION
-  ========================================================== -->
-
-  <nav class="nav">
-
-    <a href="#" class="nav-logo">
-      Batchaya Yacynte
-    </a>
-
-    <ul class="nav-links">
-      <li>
-        <a href="#about">About</a>
-      </li>
-
-      <li>
-        <a href="#work">Work</a>
-      </li>
-
-      <li>
-        <a href="#research">Research</a>
-      </li>
-
-      <li>
-        <a href="#contact" class="nav-cta">
-          Get in touch
-        </a>
-      </li>
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a href="#top" class="brand">Batchaya Yacynte<span>.</span></a>
+    <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#work">Work</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a class="btn" href="Batchaya_Yacynte_CV.pdf" target="_blank" rel="noopener">CV</a></li>
     </ul>
+  </div>
+</nav>
 
-  </nav>
+<main id="top">
 
-
-  <!-- =========================================================
-       HERO
-  ========================================================== -->
-
+  <!-- ============================== HERO -->
   <header class="hero">
-
-    <div class="hero-left">
-
-      <div class="hero-available">
-        Available from 1 January 2027
+    <div class="wrap">
+      <div>
+        <div class="status">Open to roles in Germany from January 2027</div>
+        <h1>Batchaya Yacynte</h1>
+        <p class="role">Robotics &amp; Computer Vision Engineer</p>
+        <p class="lead">
+          I build the perception and control that let drones and mobile robots navigate with cameras,
+          and I prove it on real hardware: closed-loop visual servoing, visual-inertial odometry and
+          event-based vision on embedded GPUs.
+        </p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#work">See my work</a>
+          <a class="btn" href="Batchaya_Yacynte_CV.pdf" target="_blank" rel="noopener">Download CV</a>
+          <a class="btn" href="mailto:batchaya.yacynte@gmail.com">Email me</a>
+        </div>
       </div>
-
-      <h1 class="hero-name">
-        Batchaya Yacynte —
-        <br>
-        <em>Perception</em> engineer.
-      </h1>
-
-      <p class="hero-tagline">
-        Building the vision systems that let machines navigate when GPS fails.
-        M.Eng. AI Engineering &amp; Autonomous Systems · TH Ingolstadt ·
-        Airbus Helicopters consortium.
-      </p>
-
-      <div class="hero-actions">
-
-        <a href="#work" class="btn btn-primary">
-          See my work ↓
-        </a>
-
-        <a
-          href="https://ieeexplore.ieee.org/document/10735689"
-          target="_blank"
-          rel="noopener"
-          class="btn btn-secondary"
-        >
-          IEEE Publication ↗
-        </a>
-
-        <a
-          href="Batchaya_Yacynte_CV.pdf"
-          target="_blank"
-          rel="noopener"
-          class="btn btn-secondary"
-        >
-          Download CV ↓
-        </a>
-
-      </div>
-
+      <figure class="portrait">
+        <img src="assets/img/portrait.jpg" alt="Portrait of Batchaya Yacynte" width="720" height="854">
+        <figcaption><span>Ingolstadt, Germany</span><span>M.Eng. 2026</span></figcaption>
+      </figure>
     </div>
-
-
-    <div class="hero-visual">
-
-      <img
-        src="Divan-Batchaya.jpg"
-        alt="Batchaya Yacynte"
-        class="hero-photo"
-        loading="eager"
-      >
-
-    </div>
-
   </header>
 
-
-  <!-- =========================================================
-       STATS
-  ========================================================== -->
-
-  <section class="stats">
-
-    <div class="container">
-
-      <div class="stats-grid">
-
-        <div>
-          <div class="stat-value">
-            4<sup>+</sup>
-          </div>
-
-          <div class="stat-label">
-            Years building<br>
-            perception systems
-          </div>
-        </div>
-
-
-        <div>
-          <div class="stat-value">
-            0.15<sup>°</sup>
-          </div>
-
-          <div class="stat-label">
-            Rotation accuracy<br>
-            Project ENGEL (simulation)
-          </div>
-        </div>
-
-
-        <div>
-          <div class="stat-value">
-            1<sup>st</sup>
-          </div>
-
-          <div class="stat-label">
-            Author IEEE publication<br>
-            REM 2024
-          </div>
-        </div>
-
-
-        <div>
-          <div class="stat-value">
-            3
-          </div>
-
-          <div class="stat-label">
-            Real hardware platforms<br>
-            validated outdoors
-          </div>
-        </div>
-
+  <!-- ============================== PROOF -->
+  <section aria-label="Highlights">
+    <div class="wrap">
+      <div class="proof">
+        <div class="proof-item"><b>1.3</b><span>Master's thesis grade<br>M.Eng. AI Engineering &amp; Autonomous Systems</span></div>
+        <div class="proof-item"><b>1.3</b><span>Bachelor's thesis grade<br>B.Eng. Mechatronics Engineering</span></div>
+        <div class="proof-item"><b>IEEE</b><span>First-author paper<br>REM 2024, IEEE Xplore</span></div>
+        <div class="proof-item"><b>561&nbsp;→&nbsp;7&nbsp;px</b><span>View error on a real drone flight, with my repositioning loop</span></div>
       </div>
-
+      <p class="proof-note">German grading scale: 1.0 is the best grade.</p>
     </div>
-
   </section>
 
-
-  <!-- =========================================================
-       CREDENTIALS
-  ========================================================== -->
-
-  <section class="credentials">
-
-    <div class="container">
-
-      <p class="cred-label">
-        Affiliated with
-      </p>
-
-      <div class="cred-list">
-
-        <span class="cred-badge">
-          TH Ingolstadt - M.Eng.
-        </span>
-
-        <span class="cred-badge">
-          Airbus Helicopters Consortium
-        </span>
-
-        <span class="cred-badge">
-          Fraunhofer IVI
-        </span>
-
-        <span class="cred-badge">
-          AIMotion Bavaria
-        </span>
-
-        <span class="cred-badge">
-          IEEE REM 2024 - First Author
-        </span>
-
+  <!-- ============================== WORK -->
+  <section class="section" id="work">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Selected work</p>
+        <h2>Systems that work outside the lab</h2>
+        <p>Each project below runs on real sensors or real benchmarks, not only in a notebook.</p>
       </div>
 
-    </div>
-
-  </section>
-
-
-  <hr class="divider">
-
-
-  <!-- =========================================================
-       ABOUT
-  ========================================================== -->
-
-  <section class="about-section" id="about">
-
-    <div class="container">
-
-      <div class="about-grid">
-
-        <div class="about-body">
-
-          <p class="eyebrow">
-            About
-          </p>
-
-          <h2 class="section-title">
-            Engineer, researcher,
-            <br>
-            builder.
-          </h2>
-
-          <p>
-            I'm a Cameroonian robotics engineer based in Ingolstadt, Germany.
-            My work lives at the boundary where computer vision, probabilistic
-            estimation, and control systems meet, building perception pipelines
-            that have to perform on real hardware, outdoors, under pressure.
-          </p>
-
-          <p>
-            My master's thesis, developed within an Airbus Helicopters consortium,
-            returns a UAV camera to the viewpoint of a reference image using only an
-            onboard monocular camera. In 234 Unreal Engine 5 simulation trials across
-            clear weather, rain, snow and fog it reaches 0.15° rotation accuracy and
-            about 2 px image alignment in clear weather; first tests on the real drone
-            cover the gimbal (rotation) loop. Before that, at Fraunhofer IVI, I designed an event-based
-            optical flow system for Time-to-Collision estimation that outperformed
-            three state-of-the-art methods on the MVSEC benchmark, running
-            single-threaded on NVIDIA Jetson.
-          </p>
-
-          <p>
-            I care about systems that work outside the lab. My work is validated
-            on KITTI, EuRoC, custom DJI Tello flights with OptiTrack ground truth,
-            and live outdoor field tests, not just in simulation.
-          </p>
-
+      <article class="feature">
+        <div>
+          <div class="pair">
+            <figure>
+              <img src="assets/img/engel/motivation_overlay_start.jpg" alt="Red-cyan overlay of reference and live view after the GNSS return: the two images are far apart" width="1280" height="720" loading="lazy">
+              <figcaption><b>After the GNSS return:</b> 325 px off</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/img/engel/motivation_overlay_end.jpg" alt="Overlay after repositioning: the ground of both images coincides" width="1280" height="720" loading="lazy">
+              <figcaption><b>After my loop:</b> 2.2 px off</figcaption>
+            </figure>
+          </div>
         </div>
-
-
-        <aside class="about-sidebar">
-
-          <div class="sidebar-block">
-
-            <div class="sidebar-key">
-              Open to
-            </div>
-
-            <div class="sidebar-val">
-              Robotics &amp; computer vision roles
-              <br>
-              in Germany · from 1 January 2027
-            </div>
-
+        <div>
+          <div class="tags">
+            <span class="tag">Master's thesis</span>
+            <span class="tag warm">Grade 1.3</span>
+            <span class="tag">Project ENGEL · AImotion Bavaria</span>
           </div>
-
-
-          <div class="sidebar-block">
-
-            <div class="sidebar-key">
-              Work authorisation
-            </div>
-
-            <div class="sidebar-val">
-              Eligible for EU Blue Card or the
-              <br>
-              18-month post-study job-seeker permit
-            </div>
-
+          <h3>Bringing a drone back to the exact same view</h3>
+          <p>
+            GNSS returns a drone only to within a few metres, so a photo retaken for a dataset never matches
+            the original. My system closes the gap with one camera and the stored image: it steers the gimbal
+            and the drone until the live view lines up with the reference.
+          </p>
+          <div class="stats">
+            <div><b>~400 → 2.2 px</b><span>median view error, simulation</span></div>
+            <div><b>0.15°</b><span>mean rotation error</span></div>
+            <div><b>234 trials</b><span>in clear weather, rain, snow and fog</span></div>
+            <div><b>3 real flights</b><span>against images taken a year earlier</span></div>
           </div>
-
-
-          <div class="sidebar-block">
-
-            <div class="sidebar-key">
-              Based in
-            </div>
-
-            <div class="sidebar-val">
-              Ingolstadt, Germany
-            </div>
-
+          <div class="btn-row">
+            <a class="btn btn-primary" href="engel.html">See the project</a>
+            <a class="btn" href="https://github.com/Yacynte/drone_repositioning" target="_blank" rel="noopener">Code</a>
           </div>
+        </div>
+      </article>
 
-
-          <div class="sidebar-block">
-
-            <div class="sidebar-key">
-              Core stack
-            </div>
-
-            <div class="chips">
-
-              <span class="chip">C++</span>
-              <span class="chip">Python</span>
-              <span class="chip">ROS2</span>
-              <span class="chip">PyTorch</span>
-              <span class="chip">OpenCV</span>
-              <span class="chip">UE5</span>
-              <span class="chip">Jetson</span>
-              <span class="chip">Event Cameras</span>
-              <span class="chip">KiCad</span>
-              <span class="chip">Fusion 360</span>
-
-            </div>
-
+      <div class="grid">
+        <article class="card">
+          <div class="card-img contain"><img src="assets/img/projects/event_flow.jpg" alt="Event-based optical flow estimated from a dynamic vision sensor" width="1200" height="600" loading="lazy"></div>
+          <div class="card-body">
+            <div class="tags"><span class="tag">Fraunhofer IVI</span><span class="tag">KoSiNuS</span></div>
+            <h3>Event-based optical flow for time-to-collision</h3>
+            <p>Optical flow straight from an event camera, so agricultural machines can tell how soon they would hit an obstacle. A probabilistic test keeps only event triplets that move consistently, then affine RANSAC removes the remaining outliers. Runs in ROS2 on an NVIDIA Jetson.</p>
+            <p class="result">Built for large motion, where it runs faster and stays accurate: <b>2.42 px</b> error on MVSEC, where SpikeFlowNet, EV-FlowNet, UnFlow and the original triplet method reach 3.83-6.4 px. <b>3.5 M events/s</b> on a single CPU thread.</p>
           </div>
+        </article>
 
-
-          <div class="sidebar-block">
-
-            <div class="sidebar-key">
-              Languages
+        <article class="card">
+          <div class="card-img"><img src="assets/img/projects/vio_tello.jpg" alt="Visual odometry trajectory against OptiTrack ground truth" width="1200" height="800" loading="lazy"></div>
+          <div class="card-body">
+            <div class="tags"><span class="tag">Bachelor's thesis</span><span class="tag warm">Grade 1.3</span><span class="tag">IEEE REM 2024</span></div>
+            <h3>Monocular visual-inertial odometry</h3>
+            <p>GPS-free navigation for a small drone from one camera and an IMU, tested on KITTI, in simulation and on a DJI Tello tracked by OptiTrack.</p>
+            <p class="result"><b>0.94 %</b> translation error on KITTI, <b>5.32 %</b> in real Tello flights.</p>
+            <div class="links">
+              <a class="link-arrow" href="https://ieeexplore.ieee.org/document/10735689" target="_blank" rel="noopener">Paper ↗</a>
+              <a class="link-arrow" href="https://github.com/Yacynte/Monocular-Visual-Odometry" target="_blank" rel="noopener">Code ↗</a>
             </div>
+          </div>
+        </article>
 
-            <div class="sidebar-val">
-              French &amp; English (Native)
-              <br>
-              German (B2)
+        <article class="card">
+          <div class="card-img contain"><img src="assets/img/projects/deep_vio.jpg" alt="Deep VIO trajectory compared with GPS ground truth on KITTI" width="441" height="328" loading="lazy"></div>
+          <div class="card-body">
+            <div class="tags"><span class="tag">Course project</span><span class="tag warm">Grade 1.0</span></div>
+            <h3>Deep visual-inertial odometry</h3>
+            <p>An end-to-end network that fuses camera and IMU data to estimate 6-DoF motion, for indoor flight and outdoor driving.</p>
+            <p class="result"><b>0.038 m</b> trajectory error on EuRoC MAV, <b>1.42 m</b> on KITTI.</p>
+            <div class="links"><a class="link-arrow" href="https://github.com/Yacynte/ML_VIO_THI" target="_blank" rel="noopener">Code ↗</a></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-img"><img src="assets/img/engel/farmland_heavysnow_end.jpg" alt="Photorealistic farmland scene in Unreal Engine 5 during heavy snow" width="1280" height="720" loading="lazy"></div>
+          <div class="card-body">
+            <div class="tags"><span class="tag">Project ENGEL</span><span class="tag">Unreal Engine 5</span></div>
+            <h3>A photorealistic test world with weather</h3>
+            <p>Real terrain near Ingolstadt from Google 3D Tiles in Unreal Engine 5, with a changing sky, rain, snow and fog, and a drone I can command over UDP. Every simulated trial of my thesis ran here.</p>
+            <div class="links"><a class="link-arrow" href="https://github.com/Yacynte/Engel_unrealWeather" target="_blank" rel="noopener">Code ↗</a></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-img"><img src="assets/img/projects/mapping_drone.jpg" alt="Custom-built mapping drone" width="740" height="557" loading="lazy"></div>
+          <div class="card-body">
+            <div class="tags"><span class="tag">Personal project</span><span class="tag">Hardware</span></div>
+            <h3>Surface-mapping drone, built from scratch</h3>
+            <p>I designed and built a 25 × 25 cm drone and its stereo-vision pipeline: depth, contours and area, drawn as topographic and plat maps. A low-cost alternative to surveying, validated on KITTI.</p>
+            <div class="links">
+              <a class="link-arrow" href="https://github.com/Yacynte/topography" target="_blank" rel="noopener">Mapping code ↗</a>
+              <a class="link-arrow" href="https://github.com/Yacynte/beetle_flight_control" target="_blank" rel="noopener">Flight control ↗</a>
             </div>
-
           </div>
-
-        </aside>
-
-      </div>
-
-    </div>
-
-  </section>
-
-
-  <hr class="divider">
-
-
-  <!-- =========================================================
-       WORK
-  ========================================================== -->
-
-  <section class="work-section" id="work">
-
-    <div class="container">
-
-      <p class="eyebrow">
-        Selected work
-      </p>
-
-      <h2 class="section-title">
-        Projects that ship.
-      </h2>
-
-      <p class="work-intro">
-        Real-world perception systems, embedded deployments, and autonomous
-        platforms, from Airbus-consortium UAVs to Fraunhofer agricultural robotics.
-      </p>
-
-
-      <div class="work-list">
-
-
-        <!-- =====================================================
-             PROJECT 01 — ENGEL
-        ====================================================== -->
-
-        <article class="work-item work-item-featured">
-
-          <div class="work-num">
-            01
-          </div>
-
-
-          <div class="work-content">
-
-            <div class="work-tags">
-
-              <span class="work-tag">
-                Master's Thesis
-              </span>
-
-              <span class="work-tag">
-                Airbus Helicopters Consortium · AIMotion Bavaria
-              </span>
-
-              <span class="work-tag">
-                2025 – 2026
-              </span>
-
-            </div>
-
-
-            <!-- The title links to the project page -->
-            <a
-              class="work-title"
-              href="engel.html"
-            >
-              Project ENGEL: Closed-Loop Vision-Based UAV Repositioning
-            </a>
-
-
-            <div class="work-main">
-
-
-              <!-- TEXT -->
-              <div class="work-text">
-
-                <div class="work-desc">
-                  Closed-loop monocular repositioning: after GNSS brings a UAV within
-                  a few metres of a recorded viewpoint, the system drives the vehicle
-                  and gimbal back to the exact view of the stored reference image.
-                  SuperPoint + LightGlue matches with sub-pixel refinement and
-                  uncertainty feed a PNEC rotation estimate; translation is measured
-                  as a signed image error, and saturating control laws close the loop
-                  at ~15 Hz (C++, ONNX/CUDA). Built the Unreal Engine 5 test environment
-                  from Google 3D Tiles with dynamic sky, rain, snow and fog.
-                  Results below are from simulation; first real-drone tests cover the
-                  gimbal loop only.
-                </div>
-
-
-                <div class="work-metrics">
-
-                  <span class="metric">
-                    0.15° rotation error (sim, clear)
-                  </span>
-
-                  <span class="metric">
-                    ≈2 px view alignment (sim)
-                  </span>
-
-                  <span class="metric">
-                    234 sim trials · 6 weather conditions
-                  </span>
-
-                  <span class="metric">
-                    ~31 s per run (sim)
-                  </span>
-
-                  <span class="metric">
-                    Real drone: gimbal loop tested
-                  </span>
-
-                </div>
-
-                <div class="work-links">
-                  <a class="work-link" href="https://github.com/Yacynte/drone_repositioning" target="_blank" rel="noopener">
-                    Repositioning code ↗
-                  </a>
-                  <a class="work-link" href="https://github.com/Yacynte/repositioning_controls" target="_blank" rel="noopener">
-                    Controls ↗
-                  </a>
-                  <a class="work-link" href="https://github.com/Yacynte/Engel_unrealWeather" target="_blank" rel="noopener">
-                    UE5 weather ↗
-                  </a>
-                </div>
-
-              </div>
-
-
-              <!-- =================================================
-                   MEDIA
-              ================================================== -->
-
-              <div
-                class="work-media"
-                data-media
-                aria-label="Project ENGEL media"
-              >
-               <div class="media-track">
-                <!-- VIDEO -->
-
-                <video
-                  class="project-media"
-                  autoplay
-                  muted
-                  playsinline
-                  preload="metadata"
-                  poster="assets/engel-01.png"
-                >
-
-                  <source
-                    src="assets/engel.mp4"
-                    type="video/mp4"
-                  >
-
-                  Your browser does not support HTML5 video.
-
-                </video>
-
-
-                <!-- GALLERY IMAGES -->
-
-                <img
-                  class="project-media"
-                  src="assets/Results_Capture_003.png"
-                  alt="Project ENGEL repositioning result in simulation"
-                >
-
-                <img
-                  class="project-media"
-                  src="assets/comparison_plot_rototionLog_1_002.png"
-                  alt="Rotation error over time during repositioning"
-                >
-
-                <img
-                  class="project-media"
-                  src="assets/comparison_plot_transotionLog_2_001.png"
-                  alt="Translation error over time during repositioning"
-                >
-
-               </div>
-                <!-- Status label -->
-
-                <span class="media-status">
-                  ENGEL · simulation
-                </span>
-
-              </div>
-
-            </div>
-
-          </div>
-
-
-          <div class="work-arrow">
-            ↗
-          </div>
-
         </article>
 
 
-        <!-- =====================================================
-             PROJECT 02 - Kosinus
-        ====================================================== -->
-
-        <article class="work-item">
-
-          <div class="work-num">
-            02
+        <article class="card">
+          <div class="card-img"><img src="assets/img/projects/cad_line.jpg" alt="CAD model of a vehicle assembly line concept" width="829" height="796" loading="lazy"></div>
+          <div class="card-body">
+            <div class="tags"><span class="tag">Mechatronics</span><span class="tag">CAD</span></div>
+            <h3>Robotic systems and mechanical design</h3>
+            <p>Mechanical and mechatronic designs, from an assembly-line concept and gearboxes to an agricultural seeding robot, integrated with sensing and actuation.</p>
+            <div class="links"><a class="link-arrow" href="https://youtu.be/ltKVadOVZRs" target="_blank" rel="noopener">Video ↗</a></div>
           </div>
+        </article>
+      </div>
 
+      <div class="also">
+        <div class="also-item">
+          <div class="icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a4 4 0 0 1 4 4v1h1a3 3 0 0 1 0 6h-1v1a4 4 0 0 1-8 0v-1H7a3 3 0 0 1 0-6h1V6a4 4 0 0 1 4-4z"/></svg></div>
           <div>
-
-            <div class="work-tags">
-
-              <span class="work-tag">
-                Research · KoSiNuS
-              </span>
-
-              <span class="work-tag">
-                Fraunhofer IVI
-              </span>
-
-              <span class="work-tag">
-                Apr 2025 – Mar 2026
-              </span>
-
-            </div>
-
-
-            <div class="work-title">
-              Event-Based Optical Flow for Real-Time TTC Estimation
-            </div>
-
-            <div class="work-main">
-
-                <!-- TEXT -->
-                <div class="work-text">
-
-                    <div class="work-desc">
-                    Probabilistic event-based optical flow pipeline for Time-to-Collision
-                    estimation in safety-critical agricultural autonomy. Gaussian residual
-                    model with motion-adaptive variance scaling and affine RANSAC outlier
-                    rejection, integrated into ROS2 with an IDS uEye DVS sensor on NVIDIA
-                    Jetson embedded hardware.
-                    </div>
-
-
-                    <div class="work-metrics">
-
-                    <span class="metric">
-                        2.33 px AEPE
-                    </span>
-
-                    <span class="metric">
-                        Outperforms UnFlow, EV-FlowNet, Shiba et al.
-                    </span>
-
-                    <span class="metric">
-                        3.5 Meps single-threaded on Jetson Orin
-                    </span>
-
-                    </div>
-
-                </div>
-
-
-                <!-- =================================================
-                    MEDIA
-                ================================================== -->
-
-                <div
-                    class="work-media"
-                    data-media
-                    aria-label="Project KoSiNuS media"
-                >
-
-                    <!-- VIDEO -->
-                  <div class="media-track">
-                    <video
-                    class="project-media"
-                    autoplay
-                    muted
-                    playsinline
-                    preload="metadata"
-                    poster="assets/flow_with_gt_time.png"
-                    >
-
-                    <source
-                        src="assets/flow_results.mp4"
-                        type="video/mp4"
-                    >
-
-                    Your browser does not support HTML5 video.
-
-                    </video>
-
-
-                    <!-- GALLERY IMAGES -->
-
-                    <img
-                    class="project-media"
-                    src="assets/flow_with_gt_time.png"
-                    alt="Event-based optical flow compared with ground truth"
-                    >
-                  </div>
-                    <!-- Status label -->
-
-                    <span class="media-status">
-                        KoSiNuS · Event Flow
-                    </span>
-
-                </div>
-
-            </div>
+            <h4>Robot navigation with deep Q-learning <span class="tag warm">Grade 1.3</span></h4>
+            <p>A reinforcement-learning agent that reaches ~92 % collision-free runs on random cluttered maps.</p>
+          </div>
         </div>
-
-
-          <div class="work-arrow work-arrow-hidden">
-            –
-          </div>
-
-        </article>
-
-
-        <!-- =====================================================
-             PROJECT 03 - Beetle
-        ====================================================== -->
-
-        <article class="work-item">
-
-          <div class="work-num">
-            03
-          </div>
-
+        <div class="also-item">
+          <div class="icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></div>
           <div>
-
-            <div class="work-tags">
-
-              <span class="work-tag">
-                Personal Project
-              </span>
-
-              <span class="work-tag">
-                Custom UAV Build
-              </span>
-
-            </div>
-
-
-            <div class="work-title">
-              Autonomous Surface Area Mapping Drone
-            </div>
-
-            <div class="work-main">
-
-              <div class="work-text">
-                <!-- TEXT -->
-
-                    <div class="work-desc">
-                    Designed and hand-built a custom ~25×25 cm UAV
-                    (Betaflight F405 V3 + Radxa A7A) and developed a full stereo
-                    vision pipeline for autonomous land surface area measurement.
-                    Targets agricultural and surveying use cases as a low-cost
-                    alternative to total stations. Full pipeline from stereo depth
-                    estimation to contour detection and geometric area computation,
-                    generating topographic and plat map outputs.
-                    </div>
-
-
-                    <div class="work-metrics">
-
-                    <span class="metric">
-                        KITTI validated
-                    </span>
-
-                    <span class="metric">
-                        Topographic + plat map outputs
-                    </span>
-
-                    <span class="metric">
-                        Custom hardware build
-                    </span>
-
-                    </div>
-
-                <div class="work-links">
-                  <a class="work-link" href="https://github.com/Yacynte/topography" target="_blank" rel="noopener">
-                    Mapping code ↗
-                  </a>
-                  <a class="work-link" href="https://github.com/Yacynte/beetle_flight_control" target="_blank" rel="noopener">
-                    Flight control ↗
-                  </a>
-                </div>
-
-                </div>
-
-                <!-- =================================================
-                    MEDIA
-                ================================================== -->
-
-                <div
-                    class="work-media"
-                    data-media
-                    aria-label="Beetle mapping drone media"
-                >
-
-                    <!-- VIDEO -->
-
-                    
-                    <!-- GALLERY IMAGES -->
-                  <div class="media-track">
-                    <img
-                        class="project-media"
-                        src="assets/drone_agrobot.jpg"
-                        alt="Beetle, the custom-built mapping drone"
-                    >
-
-                    <img
-                        class="project-media"
-                        src="assets/drone_agrobot-02.jpg"
-                        alt="Beetle drone hardware close-up"
-                    >
-
-                    <img
-                        class="project-media"
-                        src="assets/bettle_result.png"
-                        alt="Topographic map produced by the stereo pipeline"
-                    >
-
-                    <img
-                        class="project-media"
-                        src="assets/bettle_result-02.png"
-                        alt="Plat map with computed surface area"
-                    >
-                  </div>
-                    <!-- Status label -->
-
-                    <span class="media-status">
-                        Beetle · Maps
-                    </span>
-
-                </div>
-              </div>
-
-            </div>
-        
-
-
-          <div class="work-arrow work-arrow-hidden">
-            –
+            <h4>Digital twin of a mobile robot</h4>
+            <p>CAD, LiDAR and wheel-odometry sensor models in Unity, with noise calibrated against real recordings.</p>
           </div>
-
-        </article>
-
-
-        <!-- =================================================
-             PROJECT 04 — VIO
-        ================================================== -->
-
-        <article class="work-item">
-
-          <div class="work-num">
-            04
-          </div>
-
-
-          <div class="work-content">
-
-            <div class="work-tags">
-
-              <span class="work-tag">
-                Course Project
-              </span>
-
-              <span class="work-tag">
-                Grade 1.0
-              </span>
-
-              <span class="work-tag">
-                2025 – 2026
-              </span>
-
-            </div>
-
-
-            <div class="work-title">
-              Deep Visual-Inertial Odometry Pipeline
-            </div>
-
-
-            <div class="work-main">
-
-
-              <div class="work-text">
-
-                <div class="work-desc">
-
-                  End-to-end deep learning VIO system for
-                  GPS-free 6-DoF localization, fusing monocular
-                  camera and IMU measurements with CNNs.
-
-                  Evaluated on EuRoC MAV for indoor flight and
-                  KITTI for outdoor driving scenarios.
-
-                </div>
-
-
-                <div class="work-metrics">
-
-                  <span class="metric">
-                    0.038 m ATE — EuRoC MAV
-                  </span>
-
-                  <span class="metric">
-                    1.42 m ATE — KITTI
-                  </span>
-
-                </div>
-
-                <div class="work-links">
-                  <a class="work-link" href="https://github.com/Yacynte/ML_VIO_THI" target="_blank" rel="noopener">
-                    Code ↗
-                  </a>
-                </div>
-
-              </div>
-
-
-              <div
-                class="work-media"
-                data-media
-                aria-label="Deep VIO media"
-              >
-
-                <div class="media-track">
-
-                  <img
-                    class="project-media"
-                    src="assets/kitti_result_learning.png"
-                    alt="Deep VIO estimated trajectory on KITTI"
-                  >
-
-                  <img
-                    class="project-media"
-                    src="assets/kitti_result_learning-02.png"
-                    alt="Deep VIO trajectory compared with ground truth"
-                  >
-
-                  <img
-                    class="project-media"
-                    src="assets/kitti_result_learning-03.png"
-                    alt="Deep VIO estimated trajectory on KITTI"
-                  >
-
-                  <img
-                    class="project-media"
-                    src="assets/kitti_result_learning-04.png"
-                    alt="Deep VIO trajectory compared with ground truth"
-                  >
-
-                </div>
-
-
-                <span class="media-status">
-                  Monocular · VIO · Learning
-                </span>
-
-
-                <button
-                  class="media-control"
-                  type="button"
-                  aria-label="Pause project media"
-                >
-                  II
-                </button>
-
-              </div>
-
-            </div>
-
-          </div>
-
-
-          <div class="work-arrow work-arrow-hidden">
-            –
-          </div>
-
-        </article>
-
-
-
-        <!-- =================================================
-             PROJECT 05 — CAD / ROBOTICS
-        ================================================== -->
-
-        <article class="work-item">
-
-          <div class="work-num">
-            05
-          </div>
-
-
-          <div class="work-content">
-
-            <div class="work-tags">
-
-              <span class="work-tag">
-                Robotics Engineering
-              </span>
-
-              <span class="work-tag">
-                CAD &amp; Mechatronics
-              </span>
-
-              <span class="work-tag">
-                Personal / Industrial
-              </span>
-
-            </div>
-
-            <a
-              class="work-title"
-              href="https://youtu.be/ltKVadOVZRs"
-              target="_blank"
-              rel="noopener"
-            >
-              Robotic Systems &amp; Mechanical Design
-            </a>
-
-
-            <div class="work-main">
-
-
-              <div class="work-text">
-
-                <div class="work-desc">
-
-                  Mechanical and mechatronic engineering projects
-                  spanning robotic systems, CAD design, vehicle
-                  assembly-line concepts, and agricultural robotics.
-
-                  Designed mechanical assemblies and integrated
-                  them with electronics, actuators, sensing, and
-                  autonomous control concepts.
-
-                </div>
-
-
-                <div class="work-metrics">
-
-                  <span class="metric">
-                    CAD design
-                  </span>
-
-                  <span class="metric">
-                    Robotic assemblies
-                  </span>
-
-                  <span class="metric">
-                    Agricultural robotics
-                  </span>
-
-                  <span class="metric">
-                    Mechatronic systems
-                  </span>
-
-                </div>
-
-              </div>
-
-
-              <div
-                class="work-media"
-                data-media
-                aria-label="Robotics and CAD projects"
-              >
-
-                <div class="media-track">
-
-                  <img
-                    class="project-media"
-                    src="assets/vehicle_line.png"
-                    alt="Vehicle assembly-line concept CAD"
-                  >
-
-                  <img
-                    class="project-media"
-                    src="assets/wheel.png"
-                    alt="Wheel assembly CAD model"
-                  >
-
-                  <img
-                    class="project-media"
-                    src="assets/gearbox.png"
-                    alt="Gearbox CAD model"
-                  >
-
-                  <img
-                    class="project-media"
-                    src="assets/seeding_prototype.png"
-                    alt="Agricultural seeding robot prototype"
-                  >
-
-                </div>
-
-
-                <span class="media-status">
-                  Robotics · CAD
-                </span>
-
-
-                <button
-                  class="media-control"
-                  type="button"
-                  aria-label="Pause project media"
-                >
-                  II
-                </button>
-
-              </div>
-
-            </div>
-
-          </div>
-
-
-          <div class="work-arrow">
-            ↗
-          </div>
-
-        </article>
-
-
-
-        <!-- =================================================
-             PROJECT 06 — BACHELOR THESIS
-        ================================================== -->
-
-        <!-- <a
-          class="work-item work-item-link"
-          href="https://ieeexplore.ieee.org/document/10735689"
-          target="_blank"
-          rel="noopener"
-        > -->
-        <article class="work-item work-item-featured">
-
-          <div class="work-num">
-            06
-          </div>
-
-
-          <div class="work-content">
-
-            <div class="work-tags">
-
-              <span class="work-tag">
-                Bachelor's Thesis
-              </span>
-
-              <span class="work-tag">
-                IEEE REM 2024 · First Author
-              </span>
-
-              <span class="work-tag">
-                2022 – 2024
-              </span>
-
-            </div>
-
-            <a
-              class="work-title"
-              href="https://ieeexplore.ieee.org/document/10735689"
-              target="_blank"
-              rel="noopener"
-            >
-              Monocular Visual-Inertial Odometry
-              for GPS-Free Drone Navigation
-            </a>
-
-            <div class="work-main">
-
-               <!-- TEXT -->
-              <div class="work-text">
-                <div class="work-desc">
-
-                  Sparse optical flow VIO pipeline for autonomous
-                  drone navigation without external positioning.
-                  RANSAC-based outlier rejection and camera-IMU
-                  calibration.
-
-                  Validated across KITTI benchmark, DJI Tello flights
-                  with OptiTrack ground truth, and Unreal Engine
-                  simulation.
-
-                </div>
-
-
-                <div class="work-metrics">
-
-                    <span class="metric">
-                      0.94% translation RMSE/m — KITTI
-                    </span>
-
-                    <span class="metric">
-                      5.32% — DJI Tello real flight
-                    </span>
-
-                    <span class="metric">
-                      0.015 deg/m rotation error
-                    </span>
-
-                </div>
-
-                <div class="work-links">
-                  <a class="work-link" href="https://github.com/Yacynte/Monocular-Visual-Odometry" target="_blank" rel="noopener">
-                    Code ↗
-                  </a>
-                  <a class="work-link" href="https://github.com/Yacynte/ros-optitrack" target="_blank" rel="noopener">
-                    Tello + OptiTrack ↗
-                  </a>
-                </div>
-
-              </div>
-
-              <!-- =================================================
-                   MEDIA
-              ================================================== -->
-
-              <div
-                  class="work-media"
-                  data-media
-                  aria-label="Monocular VIO media"
-                >
-
-                  <div class="media-track">
-
-                    <img
-                      class="project-media"
-                      src="assets/tello_square.png"
-                      alt="Simulation result 3D"
-                    >
-
-                    <img
-                      class="project-media"
-                      src="assets/translation_square.png"
-                      alt="Translation result"
-                    >
-
-                    <img
-                      class="project-media"
-                      src="assets/tello_img.png"
-                      alt="Tello flight"
-                    >
-
-                    <img
-                      class="project-media"
-                      src="assets/tello_of.png"
-                      alt="Optical flow"
-                    >
-
-                  </div>
-
-
-                  <span class="media-status">
-                    Monocular · VIO · Geometry
-                  </span>
-
-
-                  <button
-                    class="media-control"
-                    type="button"
-                    aria-label="Pause project media"
-                  >
-                    II
-                  </button>
-
-                </div>
-
-            </div>
-
-          </div>
-          <div class="work-arrow">
-            ↗
-          </div>
-
-        </article>
-
-
+        </div>
       </div>
-
     </div>
-
   </section>
 
-
-  <hr class="divider">
-
-  <!-- =========================================================
-       PUBLICATION
-  ========================================================== -->
-
-  <section class="pub-section" id="research">
-
-    <div class="container">
-
-      <p class="eyebrow">
-        Publication
-      </p>
-
-      <h2 class="section-title">
-        Peer-reviewed research.
-      </h2>
-
-
-      <div class="pub-card">
-
+  <!-- ============================== EXPERIENCE & EDUCATION -->
+  <section class="section" id="experience">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Background</p>
+        <h2>Experience and education</h2>
+      </div>
+      <div class="two-col">
         <div>
-
-          <div class="pub-venue">
-            IEEE REM 2024 · First Author ·
-            DOI: 10.1109/REM63063.2024.10735689
+          <h3 class="col-title">Experience</h3>
+          <div class="timeline">
+            <div class="tl-item">
+              <div class="tl-when">Aug 2026 - Present</div>
+              <h4>Research Assistant, State Estimation and Multi-Drone Systems</h4>
+              <div class="tl-where">TTZ Unmanned Aerial Systems, TH Ingolstadt</div>
+              <p>A live Kalman filter for closed-loop Crazyflie flight, port-Hamiltonian observers (paper in preparation) and a ROS2 swarm of six Crazyflies that can join or leave mid-flight.</p>
+            </div>
+            <div class="tl-item">
+              <div class="tl-when">Apr 2025 - Nov 2026</div>
+              <h4>Graduate Research Assistant and Master's Thesis</h4>
+              <div class="tl-where">Project ENGEL, AImotion Bavaria, TH Ingolstadt · Airbus Helicopters consortium</div>
+              <p>Built the closed-loop visual repositioning system for a hexacopter with a gimbal camera (C++17, ONNX/CUDA, ~15 Hz), the Unreal Engine 5 test world with weather, and flew it on the real drone.</p>
+            </div>
+            <div class="tl-item">
+              <div class="tl-when">Apr 2025 - Mar 2026</div>
+              <h4>Graduate Research Assistant (part-time)</h4>
+              <div class="tl-where">Fraunhofer IVI, Dresden</div>
+              <p>Event-based optical flow for time-to-collision in the KoSiNuS project on safe autonomous agricultural machinery, deployed with ROS2 on NVIDIA Jetson.</p>
+            </div>
+            <div class="tl-item">
+              <div class="tl-when">Oct 2022 - Sep 2024</div>
+              <h4>Bachelor's Thesis and Robotics Internship</h4>
+              <div class="tl-where">Institut Digital Engineering (IDEE), Center for Robotics, Schweinfurt</div>
+              <p>Monocular visual-inertial odometry for drones, published at IEEE REM 2024; sensor models for a mobile-robot digital twin.</p>
+            </div>
           </div>
-
-          <div class="pub-title">
-            Getting Started With a Simple Visual-Inertial Odometry
-          </div>
-
-          <div class="pub-authors">
-            Batchaya, Y. D. et al. — Presented at IEEE REM 2024 ·
-            Published in IEEE Xplore
-          </div>
-
         </div>
-
-
-        <a
-          href="https://ieeexplore.ieee.org/document/10735689"
-          target="_blank"
-          rel="noopener"
-          class="pub-cta"
-        >
-          IEEE Xplore ↗
-        </a>
-
+        <div>
+          <h3 class="col-title">Education</h3>
+          <div class="timeline">
+            <div class="tl-item">
+              <div class="tl-when">Mar 2025 - 2026</div>
+              <h4>M.Eng. AI Engineering and Autonomous Systems</h4>
+              <div class="tl-where">Technische Hochschule Ingolstadt</div>
+              <p>Thesis: Closed-Loop Vision-Based Repositioning.</p>
+              <span class="grade">Thesis grade 1.3</span>
+            </div>
+            <div class="tl-item">
+              <div class="tl-when">Oct 2024 - Feb 2025</div>
+              <h4>M.Sc. AI for Sensors and Actuators</h4>
+              <div class="tl-where">TH Deggendorf, Campus Cham</div>
+              <p>Transferred to TH Ingolstadt after one semester.</p>
+            </div>
+            <div class="tl-item">
+              <div class="tl-when">Mar 2020 - Aug 2024</div>
+              <h4>B.Eng. Mechatronics Engineering</h4>
+              <div class="tl-where">TH Würzburg-Schweinfurt</div>
+              <p>Thesis: GPS-free monocular visual-inertial odometry for drones.</p>
+              <span class="grade">Thesis grade 1.3</span>
+            </div>
+          </div>
+        </div>
       </div>
-
     </div>
-
   </section>
 
-
-  <hr class="divider">
-
-
-  <!-- =========================================================
-       CONTACT
-  ========================================================== -->
-
-  <section class="contact-section" id="contact">
-
-    <div class="container">
-
-      <div class="contact-inner">
-
-        <p class="eyebrow">
-          Contact
-        </p>
-
-        <h2 class="section-title">
-          Let's build
-          <br>
-          something real.
-        </h2>
-
-        <p class="contact-intro">
-          Looking for robotics and computer vision roles in Germany starting
-          1 January 2027. Eligible for an EU Blue Card or the post-study
-          job-seeker permit. If you work on autonomous systems, UAVs, or embedded
-          perception — let's talk.
-        </p>
-
-
-        <div class="contact-links">
-
-          <a
-            class="contact-row"
-            href="Batchaya_Yacynte_CV.pdf"
-            target="_blank"
-            rel="noopener"
-          >
-
-            <span class="contact-key">
-              CV
-            </span>
-
-            <span class="contact-val">
-              Batchaya_Yacynte_CV.pdf
-            </span>
-
-            <span class="contact-arrow">
-              ↓
-            </span>
-
-          </a>
-
-
-          <a
-            class="contact-row"
-            href="mailto:batchaya.yacynte@gmail.com"
-          >
-
-            <span class="contact-key">
-              Email
-            </span>
-
-            <span class="contact-val">
-              batchaya.yacynte@gmail.com
-            </span>
-
-            <span class="contact-arrow">
-              →
-            </span>
-
-          </a>
-
-
-          <a
-            class="contact-row"
-            href="https://www.linkedin.com/in/batchaya-yacynte/"
-            target="_blank"
-            rel="noopener"
-          >
-
-            <span class="contact-key">
-              LinkedIn
-            </span>
-
-            <span class="contact-val">
-              linkedin.com/in/batchaya-yacynte
-            </span>
-
-            <span class="contact-arrow">
-              →
-            </span>
-
-          </a>
-
-
-          <a
-            class="contact-row"
-            href="https://github.com/Yacynte"
-            target="_blank"
-            rel="noopener"
-          >
-
-            <span class="contact-key">
-              GitHub
-            </span>
-
-            <span class="contact-val">
-              github.com/Yacynte
-            </span>
-
-            <span class="contact-arrow">
-              →
-            </span>
-
-          </a>
-
-
-          <a
-            class="contact-row"
-            href="https://ieeexplore.ieee.org/document/10735689"
-            target="_blank"
-            rel="noopener"
-          >
-
-            <span class="contact-key">
-              Publication
-            </span>
-
-            <span class="contact-val">
-              IEEE REM 2024 · DOI 10.1109/REM63063.2024.10735689
-            </span>
-
-            <span class="contact-arrow">
-              →
-            </span>
-
-          </a>
-
-        </div>
-
+  <!-- ============================== SKILLS -->
+  <section class="section" id="skills">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Toolbox</p>
+        <h2>What I work with</h2>
       </div>
-
+      <div class="skills">
+        <div class="skill"><h4>Perception</h4><div class="chips"><span class="chip">Visual servoing</span><span class="chip">Two-view geometry</span><span class="chip">VIO / SLAM</span><span class="chip">Optical flow</span><span class="chip">Event cameras</span><span class="chip">Stereo depth</span></div></div>
+        <div class="skill"><h4>Languages and ML</h4><div class="chips"><span class="chip">C++17</span><span class="chip">Python</span><span class="chip">MATLAB</span><span class="chip">PyTorch</span><span class="chip">TensorFlow</span><span class="chip">OpenCV</span><span class="chip">ONNX / CUDA</span><span class="chip">Eigen</span></div></div>
+        <div class="skill"><h4>Robotics and simulation</h4><div class="chips"><span class="chip">ROS / ROS2</span><span class="chip">PX4</span><span class="chip">ArduPilot</span><span class="chip">MAVLink</span><span class="chip">Unreal Engine 5</span><span class="chip">Unity</span><span class="chip">Gazebo</span></div></div>
+        <div class="skill"><h4>Embedded and hardware</h4><div class="chips"><span class="chip">NVIDIA Jetson</span><span class="chip">UAV builds</span><span class="chip">Gimbal cameras</span><span class="chip">KiCad</span><span class="chip">Fusion 360</span><span class="chip">Simulink</span></div></div>
+        <div class="skill"><h4>Engineering practice</h4><div class="chips"><span class="chip">Git</span><span class="chip">Linux</span><span class="chip">Docker</span><span class="chip">Jira</span><span class="chip">Statistical evaluation</span></div></div>
+        <div class="skill"><h4>Languages</h4><div class="chips"><span class="chip">English (native)</span><span class="chip">French (native)</span><span class="chip">German (B2)</span></div></div>
+      </div>
     </div>
-
   </section>
 
-
-  <!-- =========================================================
-       FOOTER
-  ========================================================== -->
-
-  <footer>
-
-    <div class="container">
-
-      <div class="footer-inner">
-
-        <div class="footer-logo">
-          Batchaya Yacynte
-        </div>
-
-        <div class="footer-meta">
-          M.Eng. AI Engineering &amp; Autonomous Systems ·
-          TH Ingolstadt · © 2026
-        </div>
-
+  <!-- ============================== PUBLICATION -->
+  <section class="section" id="publication">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Publication</p>
+        <h2>Peer-reviewed research</h2>
       </div>
-
+      <div class="pub">
+        <div>
+          <span class="tag">IEEE REM 2024 · First author</span>
+          <h3>Getting Started With a Simple Visual-Inertial Odometry</h3>
+          <p>Batchaya, Y. D., et al. Published in IEEE Xplore. DOI: 10.1109/REM63063.2024.10735689</p>
+        </div>
+        <a class="btn" href="https://ieeexplore.ieee.org/document/10735689" target="_blank" rel="noopener">Read on IEEE Xplore ↗</a>
+      </div>
     </div>
+  </section>
 
-  </footer>
+  <!-- ============================== CONTACT -->
+  <section class="section" id="contact">
+    <div class="wrap">
+      <div class="contact">
+        <div>
+          <h2>Let's talk</h2>
+          <p>I'm looking for robotics and computer vision roles in Germany, starting January 2027. If you work on drones, autonomous machines or embedded perception, I'd like to hear from you.</p>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="mailto:batchaya.yacynte@gmail.com">batchaya.yacynte@gmail.com</a>
+            <a class="btn" href="https://www.linkedin.com/in/batchaya-yacynte/" target="_blank" rel="noopener">LinkedIn</a>
+            <a class="btn" href="https://github.com/Yacynte" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+        <dl class="facts">
+          <div><dt>Based in</dt><dd>Ingolstadt, Germany</dd></div>
+          <div><dt>Available</dt><dd>From 1 January 2027</dd></div>
+          <div><dt>Work authorisation</dt><dd>Hold a German work permit</dd></div>
+          <div><dt>CV</dt><dd><a href="Batchaya_Yacynte_CV.pdf" target="_blank" rel="noopener">Download PDF</a></dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
 
+</main>
 
-  <!-- JavaScript -->
-  <script src="media.js"></script>
+<footer class="footer">
+  <div class="wrap">
+    <span>© <span id="year">2026</span> Batchaya Yacynte</span>
+    <span><a href="https://github.com/Yacynte" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.linkedin.com/in/batchaya-yacynte/" target="_blank" rel="noopener">LinkedIn</a></span>
+  </div>
+</footer>
 
+<script src="js/main.js"></script>
 </body>
 </html>

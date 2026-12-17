@@ -1,4 +1,5 @@
 resume_may.pdf
-assets/ivi*
-assets/results_pnec*
 *.docx
+**/assets/ivi*
+**/assets/results_pnec*
+hw_imgs/
